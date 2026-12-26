@@ -1,0 +1,62 @@
+---
+title: ClipStash Privacy Policy
+permalink: /
+---
+
+_Effective 26 December 2026_
+
+ClipStash is a Chrome extension for saving YouTube Shorts and Instagram Reels to a personal "swipe file". This policy explains what the extension stores and where.
+
+## The short version
+
+- Everything you save stays **in your own browser**, on your own computer.
+- The extension has **no servers**. It does not send your data anywhere: no analytics, no tracking, no ads, no account.
+- Nobody else, including the developer, can see what you save.
+
+## What the extension stores
+
+The extension only reads a page when you click its **Save** button or **Refresh stats** on a YouTube Short or an Instagram Reel. It then stores:
+
+- details shown on that page: the video's link, the channel or account name, the title or caption, the description, hashtags, the video's public keyword tags, the view and like counts, and the upload date;
+- the time you saved it, and the time of each later refresh;
+- anything you add yourself: hook notes, folders, format tags, and views or dates you type in;
+- small settings, such as when you dismissed a notice.
+
+All of this is kept in Chrome's local extension storage (`chrome.storage.local`) on your device.
+
+The extension does **not** collect your name, email, YouTube or Instagram account, passwords, browsing history, or any page you did not choose to save. It never reads YouTube or Instagram in the background and never visits pages on its own.
+
+## Sharing
+
+None. The extension doesn't transmit, sell or share your data. The only time data leaves the extension is when **you** click **Export CSV**, which saves a file to your computer. What happens to that file afterwards is up to you.
+
+## Permissions and why they're needed
+
+| Permission | Why |
+|---|---|
+| `storage`, `unlimitedStorage` | To keep your swipe file on your device without a size cap. |
+| Access to `www.youtube.com` and `www.instagram.com` | To show the Save button on Shorts and Reels, and to read the video's details from the page when you click it. |
+
+## Keeping or deleting your data
+
+- Delete any saved video from the dashboard, or with **Remove from swipe file** in the Save popover.
+- Uninstalling the extension deletes everything it stored.
+- Export a copy at any time with **Export CSV**.
+
+## Developer-side quality checks
+
+To catch YouTube or Instagram layout changes early, the developer runs an automated daily check on their own build servers that opens a few public videos. It never involves your browser or your data.
+
+## Children
+
+The extension is not directed at children under 13 and collects no personal information from anyone.
+
+## Changes
+
+If this policy changes, the new version will be posted at this address with a new effective date. Any future feature that sends data off your device would be optional, off by default, and described here before it ships.
+
+## Contact
+
+Questions: **clipstash.app@gmail.com**
+
+_Not affiliated with, endorsed by or sponsored by YouTube, Google, Instagram or Meta._
