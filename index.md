@@ -15,12 +15,12 @@ ClipStash is a Chrome extension for saving YouTube Shorts and Instagram Reels to
 
 ## What the extension stores
 
-The extension only reads a page when you click its **Save** button or **Refresh stats** on a YouTube Short or an Instagram Reel. It then stores:
+The extension only reads a page when you click **Save**, **Copy** or **Refresh stats** on a YouTube Short or an Instagram Reel (or press their keyboard shortcuts). **Copy** stores nothing: it shows the details so you can put them on your clipboard. **Save** and **Refresh stats** store:
 
 - details shown on that page: the video's link, the channel or account name, the title or caption, the description, hashtags, the video's public keyword tags, the view and like counts, and the upload date;
 - the time you saved it, and the time of each later refresh;
 - anything you add yourself: hook notes, folders, format tags, and views or dates you type in;
-- small settings, such as when you dismissed a notice.
+- small settings, such as when you dismissed a notice or last downloaded a backup.
 
 All of this is kept in Chrome's local extension storage (`chrome.storage.local`) on your device.
 
@@ -28,7 +28,9 @@ The extension does **not** collect your name, email, YouTube or Instagram accoun
 
 ## Sharing
 
-None. The extension doesn't transmit, sell or share your data. The only time data leaves the extension is when **you** click **Export CSV**, which saves a file to your computer. What happens to that file afterwards is up to you.
+None. The extension doesn't transmit, sell or share your data. Data leaves the extension only when **you** act: **Export CSV** and **Download backup** save a file to your computer, and **Copy** puts text on your clipboard. What happens to that file or text afterwards is up to you. **Restore from a backup** reads only the file you pick.
+
+A few links open only when you click them: the YouTube Shorts page on the welcome screen, an email to the developer for Pro early access, and the Chrome Web Store review page. Clicking them doesn't send any of your saved data.
 
 ## Permissions and why they're needed
 
@@ -41,7 +43,7 @@ None. The extension doesn't transmit, sell or share your data. The only time dat
 
 - Delete any saved video from the dashboard, or with **Remove from swipe file** in the Save popover.
 - Uninstalling the extension deletes everything it stored.
-- Export a copy at any time with **Export CSV**.
+- Export a copy at any time with **Export CSV**, or keep a full copy with **Backup → Download backup** (restore it in any browser with **Restore from a backup**).
 
 ## Developer-side quality checks
 
