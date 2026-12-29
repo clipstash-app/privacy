@@ -22,6 +22,8 @@ The extension only reads a page when you click **Save**, **Copy** or **Refresh s
 - anything you add yourself: hook notes, folders, format tags, and views or dates you type in;
 - small settings, such as when you dismissed a notice or last downloaded a backup.
 
+**Video bookmarks.** On a YouTube video page, when you click **🔖 Mark** (or press its shortcut), the extension reads where the video is playing and stores that time with the video's link, title and channel, plus any note you type. When you click **Import chapters**, it reads the chapter list the creator put in the video's description. Nothing else on the page is read.
+
 All of this is kept in Chrome's local extension storage (`chrome.storage.local`) on your device.
 
 The extension does **not** collect your name, email, YouTube or Instagram account, passwords, browsing history, or any page you did not choose to save. It never reads YouTube or Instagram in the background and never visits pages on its own.
@@ -31,6 +33,8 @@ The extension does **not** collect your name, email, YouTube or Instagram accoun
 None. The extension doesn't transmit, sell or share your data. Data leaves the extension only when **you** act: **Export CSV** and **Download backup** save a file to your computer, and **Copy** puts text on your clipboard. What happens to that file or text afterwards is up to you. **Restore from a backup** reads only the file you pick.
 
 A few links open only when you click them: the YouTube Shorts page on the welcome screen, an email to the developer for Pro early access, and the Chrome Web Store review page. Clicking them doesn't send any of your saved data.
+
+**Thumbnails.** The dashboard's Board and Bookmarks views, and pages you create with **Share**, show each YouTube video's public thumbnail image, loaded from YouTube's image server (`i.ytimg.com`) by the video's ID, like any web page showing a YouTube thumbnail. Your browser asks for the image without a referrer. No saved data, notes or account details are sent with it. Instagram Reels show a placeholder instead.
 
 ## Permissions and why they're needed
 
@@ -43,7 +47,8 @@ A few links open only when you click them: the YouTube Shorts page on the welcom
 
 - Delete any saved video from the dashboard, or with **Remove from swipe file** in the Save popover.
 - Uninstalling the extension deletes everything it stored.
-- Export a copy at any time with **Export CSV**, or keep a full copy with **Backup → Download backup** (restore it in any browser with **Restore from a backup**).
+- Export a copy at any time with **Export CSV**, or keep a full copy with **Backup → Download backup** (restore it in any browser with **Restore from a backup**). Backups include your video bookmarks.
+- **Share** saves a page of the videos you choose as a file on your computer. It is shared only if you send it to someone.
 
 ## Developer-side quality checks
 
